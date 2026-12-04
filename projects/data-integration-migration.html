@@ -123,16 +123,16 @@
         <header class="cs-head">
           <p class="eyebrow reveal"><span>01</span>Architecture</p>
           <h2 class="reveal">Many sources, <em>one warehouse</em></h2>
-          <p class="reveal">APIs and Python + SQL workflows pulled every source into PostgreSQL, ready for reporting.</p>
+          <p class="reveal">Python + SQL workflows pulled every source into PostgreSQL, ready for reporting.</p>
         </header>
         <ol class="pipe" aria-label="Data flow from six sources to reporting tools">
           <li class="pipe__stage stage--sage reveal" style="--i: 0; --d: 0.00s">
-            <span class="ico stage--sage" aria-hidden="true"><span class="ms">api</span></span>
+            <span class="ico stage--sage" aria-hidden="true"><span class="ms">merge</span></span>
             <div><span class="pipe__kind">Sources</span><span class="pipe__name">6 data sources</span><ul class="pipe__chips"><li>Adobe Analytics</li><li>Google Analytics</li><li>Baidu Analytics</li><li>PostgreSQL</li><li>SQL Server</li><li>Excel</li></ul></div>
           </li>
           <li class="pipe__stage stage--marigold reveal" style="--i: 1; --d: 0.08s">
             <span class="ico stage--marigold" aria-hidden="true"><span class="ms">sync_alt</span></span>
-            <div><span class="pipe__kind">Transform</span><span class="pipe__name">Python + SQL ETL</span><span class="pipe__detail">APIs and workflows</span><ul class="pipe__chips"><li>pandas</li><li>NumPy</li><li>requests</li></ul></div>
+            <div><span class="pipe__kind">Transform</span><span class="pipe__name">Python + SQL ETL</span><span class="pipe__detail">Automated workflows</span><ul class="pipe__chips"><li>pandas</li><li>NumPy</li><li>requests</li></ul></div>
           </li>
           <li class="pipe__stage stage--accent reveal" style="--i: 2; --d: 0.16s">
             <span class="ico stage--accent" aria-hidden="true"><span class="ms">database</span></span>
@@ -222,10 +222,10 @@
         </header>
         <ol class="steps">
           <li class="step reveal" style="--d: 0.00s">
-            <span class="step__icon" aria-hidden="true"><span class="ms">api</span></span>
+            <span class="step__icon" aria-hidden="true"><span class="ms">merge</span></span>
             <span class="step__n">Step 01</span>
             <strong>Connected the sources</strong>
-            <span class="step__text">APIs for Adobe, Google and Baidu Analytics, plus databases and Excel</span>
+            <span class="step__text">Adobe, Google and Baidu Analytics data, plus databases and Excel</span>
           </li>
           <li class="step reveal" style="--d: 0.08s">
             <span class="step__icon" aria-hidden="true"><span class="ms">sync_alt</span></span>
@@ -252,7 +252,7 @@
             <span class="step__text">Pivot and unpivot transformations</span>
           </li>
         </ol>
-        <ul class="chips-row reveal" aria-label="Tools and techniques"><li>Python</li><li>pandas</li><li>NumPy</li><li>SQL</li><li>PostgreSQL</li><li>SQL Server</li><li>APIs</li><li>Power BI</li><li>Tableau</li></ul>
+        <ul class="chips-row reveal" aria-label="Tools and techniques"><li>Python</li><li>pandas</li><li>NumPy</li><li>SQL</li><li>PostgreSQL</li><li>SQL Server</li><li>Power BI</li><li>Tableau</li></ul>
       </div>
     </section>
 

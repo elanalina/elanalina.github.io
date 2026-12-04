@@ -6,9 +6,9 @@
 window.RESUME_DB = {
   engineers: {
     description: 'Who I am, in one row',
-    columns: ['handle', 'name', 'role', 'superpower', 'currently'],
+    columns: ['handle', 'name', 'role', 'experience', 'superpower', 'currently'],
     rows: [
-      ['elanalina', 'Elanaliina Elanchezhiyan', 'Senior Data Engineer', 'making slow queries fast', 'Accenture'],
+      ['elanalina', 'Elanaliina Elanchezhiyan', 'Senior Data Engineer', '5+ years', 'making slow queries fast', 'Accenture'],
     ],
   },
 
@@ -57,7 +57,6 @@ window.RESUME_DB = {
       ['SQL', 'Stored procedures'],
       ['SQL', 'Views & functions'],
       ['Pipelines', 'ETL workflows'],
-      ['Pipelines', 'APIs'],
       ['Pipelines', 'Azure Data Factory'],
       ['Pipelines', 'Azure Data Lake Storage'],
       ['Pipelines', 'Web data extraction'],
