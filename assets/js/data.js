@@ -26,7 +26,7 @@ window.RESUME_DB = {
     description: 'Selected case studies (clients kept confidential)',
     columns: ['name', 'client', 'role', 'highlight'],
     rows: [
-      ['Global Data Center Supply Chain Analytics', 'Technology client', 'Analytics consultant', 'real-time KPI dashboards with an AI chatbot + AI insights'],
+      ['Global Data Center Supply Chain Analytics', 'Technology client', 'Analytics consultant', 'planning dashboards, delivery matching, rolling forecast, AI chatbot'],
       ['Enterprise Analytics: Functional & QA', 'Global heavy-equipment manufacturer', 'Functional & QA consultant', 'defects resolved across 15 analytics screens'],
       ['Enterprise Data Integration & Migration', 'Fortune Global 100 PC & printing company', 'Data engineer', '100M+ records migrated, ETL cut from 8.5 h to 2 h'],
     ],
