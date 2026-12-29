@@ -7,6 +7,8 @@ Plain HTML, CSS and vanilla JavaScript: no build step, no frameworks, no tracker
 
 ## Highlights
 
+- **Good data takes work. Using it shouldn’t.** An ivory and terracotta layout with self-hosted Instrument Serif and an AI-edited studio portrait.
+
 - **Data pipeline:** a custom isometric illustration of the path from raw data to dashboards.
 - **Query my résumé:** the SQL Lab has a working, read-only SQL console
   (`assets/js/sql.js`), with `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`,

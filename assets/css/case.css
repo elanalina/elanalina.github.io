@@ -382,7 +382,7 @@
 .slot {
   padding: 2px 9px;
   border-radius: 6px;
-  background: rgb(232 120 160 / .16);
+  background: rgb(207 103 65 / .16);
   color: var(--c-kw);
   transition: background-color .3s;
 }
@@ -819,7 +819,7 @@ html:not(.js) .ring__fill { stroke-dashoffset: 0; }
   100% { transform: translateY(calc(var(--gap) - 10px)); opacity: 0; }
 }
 @keyframes typing { 0%, 60%, 100% { transform: translateY(0); opacity: .5; } 30% { transform: translateY(-4px); opacity: 1; } }
-@keyframes flash { 0% { background-color: rgb(232 120 160 / .55); } 100% { background-color: rgb(232 120 160 / .16); } }
+@keyframes flash { 0% { background-color: rgb(207 103 65 / .55); } 100% { background-color: rgb(207 103 65 / .16); } }
 @keyframes lane { from { left: -40px; } to { left: calc(100% + 10px); } }
 @keyframes lane-y { from { top: -30px; } to { top: calc(100% + 4px); } }
 @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
@@ -871,8 +871,8 @@ html:not(.js) .ring__fill { stroke-dashoffset: 0; }
 .alloc__due { display: flex; flex: 0 0 auto; flex-wrap: wrap; width: calc(var(--w) / 150 * 100%); }
 .alloc__due .alloc__seg { width: calc(var(--seg) * 100%); }
 .alloc__due b { flex: 0 0 calc(100% - 8px); margin-top: 8px; padding-top: 6px; border-top: 2px solid var(--line-strong); color: var(--ink); font-size: .86rem; font-weight: 600; }
-.alloc .a { background: #6b1d38; }
-.alloc .b { background: #a8476a; }
+.alloc .a { background: #302921; }
+.alloc .b { background: #a44828; }
 .alloc .c { background: #316376; }
 .alloc .open { border: 1px dashed var(--accent); background: transparent; color: var(--ink); }
 .alloc__key { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 0; color: var(--ink-2); font-size: .9rem; list-style: none; }

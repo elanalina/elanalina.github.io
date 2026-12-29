@@ -47,7 +47,7 @@
     root.setAttribute('data-theme', theme);
     if (persist) { try { localStorage.setItem('theme', theme); } catch (e) { /* private mode */ } }
     if (themeBtn) themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
-    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#21151b' : '#FFF1F4');
+    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#171412' : '#f7f3ee');
   }
 
   function toggleTheme(originEl) {
@@ -651,7 +651,7 @@
 
   /* A little hello for anyone who opens DevTools. */
   if (window.console && console.log) {
-    console.log('%cHi there, fellow developer!', 'font: 600 14px/1.6 system-ui, sans-serif; color: #892746');
-    console.log('%cThis site is plain HTML, CSS & JS. Try SELECT * FROM skills; in the SQL Lab.', 'color: #745762');
+    console.log('%cHi there, fellow developer!', 'font: 600 14px/1.6 system-ui, sans-serif; color: #a54128');
+    console.log('%cThis site is plain HTML, CSS & JS. Try SELECT * FROM skills; in the SQL Lab.', 'color: #64594f');
   }
 })();
