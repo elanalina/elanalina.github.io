@@ -8,7 +8,7 @@ window.RESUME_DB = {
     description: 'Who I am, in one row',
     columns: ['handle', 'name', 'role', 'experience', 'superpower', 'currently'],
     rows: [
-      ['elanalina', 'Elanaliina Elanchezhiyan', 'Senior Data Engineer', '5+ years', 'making slow queries fast', 'Accenture'],
+      ['elanalina', 'Elanalina Elanchezhiyan', 'Senior Data Engineer', '5+ years', 'making slow queries fast', 'Accenture'],
     ],
   },
 

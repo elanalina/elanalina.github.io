@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 646 544" width="646" height="544">
+  <title>Supply chain data pipeline</title>
+  <desc>Raw data feeds related SQL models. The resulting metrics appear in dashboards.</desc>
+  <defs>
+    <linearGradient id="side"><stop stop-color="#e3a5b8"/><stop offset=".4" stop-color="#ffedf2"/><stop offset=".5" stop-color="#efbaca"/><stop offset=".501" stop-color="#bb6b85"/><stop offset=".96" stop-color="#d889a3"/><stop offset="1" stop-color="#f2c6d4"/></linearGradient>
+    <linearGradient id="face" x2=".5" y2="1"><stop stop-color="#eeb8c9"/><stop offset=".5" stop-color="#fce6ef"/><stop offset="1" stop-color="#fffafa"/></linearGradient>
+    <linearGradient id="wall" x2=".1" y2="1"><stop stop-color="#ab4167"/><stop offset="1" stop-color="#72203e"/></linearGradient>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#efadc0"/><stop offset="1" stop-color="#c76587"/></linearGradient>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="6" height="6"><circle cx="3" cy="3" r="1.2" fill="#a2385e"/></pattern>
+    <pattern id="rows" patternUnits="userSpaceOnUse" width="60" height="9"><path d="M0 9H60M13 0V9M30 0V9" fill="none" stroke="#a44c68" stroke-width=".7"/></pattern>
+    <pattern id="records" patternUnits="userSpaceOnUse" width="9" height="9"><rect x="1" y="1" width="6.5" height="6.5" rx="1" fill="#953959"/><path d="M2 2h5" stroke="#e298b0"/></pattern>
+    <filter id="shade" x="-30%" y="-50%" width="160%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+    <path id="panel" d="M-190 83.6 -9 4Q0 0 9 4L190 83.6Q199 88 190 92.4L9 172Q0 176 -9 172L-190 92.4Q-199 88 -190 83.6Z"/>
+    <g id="tray" stroke="#8a3a58" stroke-width="1.15" stroke-linejoin="round">
+      <path d="M-194.5 88v13Q-194.5 103 -190 105.4L-9 185Q0 189 9 185L190 105.4Q194.5 103 194.5 101V88" fill="url(#side)"/>
+      <use href="#panel" y="9" stroke-width=".6" opacity=".7"/>
+      <use href="#panel" fill="url(#face)"/>
+      <use href="#panel" transform="translate(0 4) scale(.955)" stroke-width=".7" opacity=".7"/>
+      <path d="M-185 99l22 9.7m3 1.3 5 2.2m4 1.8 5 2.2" stroke-width="2.7"/>
+    </g>
+    <g id="table" stroke="#86294b" stroke-width="1.15">
+      <rect x="4" y="4" width="60" height="45" fill="#dda1b3" stroke="none"/>
+      <rect x="0" y="0" width="60" height="45" rx="2" fill="#fff9f8"/>
+      <rect width="60" height="45" rx="2" fill="url(#rows)"/>
+      <rect width="60" height="9" rx="1" fill="#a04060"/>
+      <path d="M4 4h15m30 0h6" stroke="#ffe0eb" stroke-width="2"/>
+      <path d="M4 14h5m-5 8h5m-5 9h5m-5 9h5M34 14h12m-12 9h20m-20 9h8" stroke="#cd7191" stroke-width="2.5"/>
+    </g>
+    <g id="port"><circle r="4" fill="#fffbfd" stroke="#942649" stroke-width="1.1"/><circle r="1.5" fill="#942649" stroke="none"/></g>
+    <g id="pin"><circle r="3.6" fill="#8a2951"/><circle r="8" stroke="#b26781" fill="none" stroke-width=".8"/></g>
+    <g id="guide" fill="none" stroke="#ae5f7b" stroke-width="1">
+      <path d="M0 0h10l30 -35h11"/><circle cx="51" cy="-35" r="2.3" fill="#94284a"/>
+      <circle r="3" fill="#fff0f4"/>
+    </g>
+  </defs>
+  <g transform="translate(244 0)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#panel" y="360" filter="url(#shade)" fill="#8b2047" opacity=".16"/>
+    <path stroke="#b3758a" stroke-width=".9" stroke-dasharray="2 5" d="M-180 169V447 M180 169V447 M0 28V512 M-222 440l230 101 M222 440l-230 101 M-222 472l420 -185 M222 472l-420 -185"/>
+    <!-- Ingest: data blocks, columnar records and the unfilled input edge -->
+    <g transform="translate(0 336)">
+      <use href="#tray"/>
+      <g transform="matrix(1 .44 -1 .44 0 0)">
+        <rect x="17" y="17" width="166" height="166" fill="url(#dots)" opacity=".38"/>
+        <rect x="26" y="26" width="149" height="149" fill="url(#records)" opacity=".44"/>
+        <path d="M26 26h54v54H26zM90 81h27v26h-27zM27 90h54v81H27zM90 117h54v54H90zM153 27h18v72h-18zM126 36h18v72h-18zM153 117h18v54h-18z" fill="url(#records)"/>
+        <path d="M26 26h54v54H26zM90 117h54v54H90zM153 27h18v72h-18z" fill="#640f2c" opacity=".24"/>
+      </g>
+    </g>
+    <!-- SQL model: keys link four related tables -->
+    <g transform="translate(0 213)">
+      <use href="#tray"/>
+      <g transform="matrix(1 .44 -1 .44 0 0)">
+        <rect x="17" y="17" width="166" height="166" fill="url(#dots)" opacity=".32"/>
+        <path stroke="#8f2947" stroke-width="1.7" d="M82 52H118M50 73v54M148 73v54M81 145h18V61h19M82 157h36"/>
+        <use href="#table" x="22" y="28"/><use href="#table" x="118" y="28"/>
+        <use href="#table" x="22" y="127"/><use href="#table" x="118" y="127"/>
+        <use href="#port" x="50" y="73"/><use href="#port" x="50" y="127"/>
+        <use href="#port" x="148" y="73"/><use href="#port" x="148" y="127"/>
+        <use href="#port" x="82" y="145"/><use href="#port" x="82" y="157"/>
+        <use href="#port" x="118" y="157"/><use href="#port" x="99" y="100"/>
+      </g>
+    </g>
+    <!-- Reporting: a miniature isometric column chart -->
+    <g transform="translate(0 90)">
+      <use href="#tray"/>
+      <g transform="matrix(1 .44 -1 .44 0 0)">
+        <rect x="17" y="17" width="166" height="166" fill="url(#dots)" opacity=".35"/>
+        <path stroke="#b76b82" stroke-width=".9" d="M40 175h119V20M26 53h128M26 86h128M26 119h128M26 152h128" stroke-dasharray="3 5"/>
+        <path stroke="#9d3a5b" stroke-width="1.2" d="M135 175V26 M149 175V26"/>
+        <path stroke="#bc6785" stroke-width="3" d="M165 174h10m-10 -7h10m-10 -7h10"/>
+      </g>
+      <g transform="translate(65 59.4)" stroke="#76233f" stroke-width="1">
+        <path d="M-24 0 L0 10.56 L24 0L0 -10.56Z" fill="#ab466b" opacity=".19" stroke="none" transform="translate(0 4)"/>
+        <path d="M-21 0l21 9.24v-126l-21 -9.24Z" fill="url(#light)"/>
+        <path d="M21 0l-21 9.24v-126l21 -9.24Z" fill="url(#wall)"/>
+        <path d="M-21 -126l21 -9.24 21 9.24 -21 9.24Z" fill="#ffd5e2"/>
+        <path d="M-18 -122v119" stroke="#ffedf0" opacity=".9"/>
+        <path d="M-15 -121v119m3 1v-119m3 1v119m3 1v-119" stroke="#9a3457" opacity=".35" stroke-width=".65"/>
+      </g>
+      <g transform="translate(39 70.84)" stroke="#76233f" stroke-width="1">
+        <path d="M-24 0 L0 10.56 L24 0L0 -10.56Z" fill="#ab466b" opacity=".19" stroke="none" transform="translate(0 4)"/>
+        <path d="M-21 0l21 9.24v-101l-21 -9.24Z" fill="url(#light)"/>
+        <path d="M21 0l-21 9.24v-101l21 -9.24Z" fill="url(#wall)"/>
+        <path d="M-21 -101l21 -9.24 21 9.24 -21 9.24Z" fill="#ffd5e2"/>
+        <path d="M-18 -97v94" stroke="#ffedf0" opacity=".9"/>
+        <path d="M-15 -96v94m3 1v-94m3 1v94m3 1v-94" stroke="#9a3457" opacity=".35" stroke-width=".65"/>
+      </g>
+      <g transform="translate(13 82.28)" stroke="#76233f" stroke-width="1">
+        <path d="M-24 0 L0 10.56 L24 0L0 -10.56Z" fill="#ab466b" opacity=".19" stroke="none" transform="translate(0 4)"/>
+        <path d="M-21 0l21 9.24v-81l-21 -9.24Z" fill="url(#light)"/>
+        <path d="M21 0l-21 9.24v-81l21 -9.24Z" fill="url(#wall)"/>
+        <path d="M-21 -81l21 -9.24 21 9.24 -21 9.24Z" fill="#ffd5e2"/>
+        <path d="M-18 -77v74" stroke="#ffedf0" opacity=".9"/>
+        <path d="M-15 -76v74m3 1v-74m3 1v74m3 1v-74" stroke="#9a3457" opacity=".35" stroke-width=".65"/>
+      </g>
+      <g transform="translate(-13 93.72)" stroke="#76233f" stroke-width="1">
+        <path d="M-24 0 L0 10.56 L24 0L0 -10.56Z" fill="#ab466b" opacity=".19" stroke="none" transform="translate(0 4)"/>
+        <path d="M-21 0l21 9.24v-45l-21 -9.24Z" fill="url(#light)"/>
+        <path d="M21 0l-21 9.24v-45l21 -9.24Z" fill="url(#wall)"/>
+        <path d="M-21 -45l21 -9.24 21 9.24 -21 9.24Z" fill="#ffd5e2"/>
+        <path d="M-18 -41v38" stroke="#ffedf0" opacity=".9"/>
+        <path d="M-15 -40v38m3 1v-38m3 1v38m3 1v-38" stroke="#9a3457" opacity=".35" stroke-width=".65"/>
+      </g>
+      <g transform="translate(-39 105.16)" stroke="#76233f" stroke-width="1">
+        <path d="M-24 0 L0 10.56 L24 0L0 -10.56Z" fill="#ab466b" opacity=".19" stroke="none" transform="translate(0 4)"/>
+        <path d="M-21 0l21 9.24v-56l-21 -9.24Z" fill="url(#light)"/>
+        <path d="M21 0l-21 9.24v-56l21 -9.24Z" fill="url(#wall)"/>
+        <path d="M-21 -56l21 -9.24 21 9.24 -21 9.24Z" fill="#ffd5e2"/>
+        <path d="M-18 -52v49" stroke="#ffedf0" opacity=".9"/>
+        <path d="M-15 -51v49m3 1v-49m3 1v49m3 1v-49" stroke="#9a3457" opacity=".35" stroke-width=".65"/>
+      </g>
+      <g transform="translate(-65 116.6)" stroke="#76233f" stroke-width="1">
+        <path d="M-24 0 L0 10.56 L24 0L0 -10.56Z" fill="#ab466b" opacity=".19" stroke="none" transform="translate(0 4)"/>
+        <path d="M-21 0l21 9.24v-34l-21 -9.24Z" fill="url(#light)"/>
+        <path d="M21 0l-21 9.24v-34l21 -9.24Z" fill="url(#wall)"/>
+        <path d="M-21 -34l21 -9.24 21 9.24 -21 9.24Z" fill="#ffd5e2"/>
+        <path d="M-18 -30v27" stroke="#ffedf0" opacity=".9"/>
+        <path d="M-15 -29v27m3 1v-27m3 1v27m3 1v-27" stroke="#9a3457" opacity=".35" stroke-width=".65"/>
+      </g>
+    </g>
+    <g stroke="#aa5c79" stroke-width="1" stroke-dasharray="2 5">
+      <path d="M-174 209v71m0 52v71M174 209v71m0 52v71M0 279v105M0 402v106"/>
+    </g>
+    <use href="#guide" x="195" y="182"/>
+    <use href="#guide" x="195" y="305"/>
+    <use href="#guide" x="195" y="428"/>
+    <use href="#pin" x="0" y="330"/>
+    <use href="#pin" x="0" y="453"/>
+  </g>
+</svg>
