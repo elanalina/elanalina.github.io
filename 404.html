@@ -6,19 +6,18 @@
   <title>404 · Page not found · Elanaliina Elanchezhiyan</title>
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="/assets/img/favicon-48.png" type="image/png" sizes="48x48">
-  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,0..100,0..1;1,9..144,300..800,0..100,0..1&amp;family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,300..500,0..1,0&amp;icon_names=api,arrow_back,arrow_downward,arrow_forward,arrow_outward,bar_chart,bolt,bug_report,chat_bubble,check,checklist,close,content_copy,dark_mode,dashboard,data_object,database,description,donut_large,event_repeat,fact_check,filter_alt,functions,inventory_2,keyboard_return,light_mode,lock,mail,menu,merge,monitoring,pivot_table_chart,query_stats,rule,schema,search,send,show_chart,smart_toy,speed,storage,swap_horiz,sync_alt,table_chart,task_alt,timer,touch_app,trending_down,tune,verified,verified_user,view_quilt,wand_stars&amp;display=block">
-  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="icon" href="/assets/img/favicon-48.png?v=blush1" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg?v=blush1" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/instrumentsans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css?v=blush1">
   <script>
     (function () {
       var theme;
       try { theme = localStorage.getItem('theme'); } catch (e) {}
       if (theme !== 'dark' && theme !== 'light') {
-        theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        theme = 'light';
       }
       document.documentElement.setAttribute('data-theme', theme);
     })();
@@ -28,7 +27,7 @@
     .nf__inner { width: min(640px, 100%); }
     .nf .console__screen { height: auto; padding-bottom: 14px; }
     .nf h1 { margin: 44px 0 16px; font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -0.03em; }
-    .nf h1 em { color: var(--accent); font-style: italic; font-weight: 400; font-variation-settings: "SOFT" 100, "WONK" 1; }
+    .nf h1 em { color: var(--accent); font-style: italic; font-weight: 400;  }
     .nf p { max-width: 46ch; margin-bottom: 32px; font-size: 1.12rem; }
   </style>
 </head>

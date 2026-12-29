@@ -47,7 +47,7 @@
     root.setAttribute('data-theme', theme);
     if (persist) { try { localStorage.setItem('theme', theme); } catch (e) { /* private mode */ } }
     if (themeBtn) themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
-    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#16110E' : '#F7F0E6');
+    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#21151b' : '#FFF1F4');
   }
 
   function toggleTheme(originEl) {
@@ -72,20 +72,14 @@
   applyTheme(isDark() ? 'dark' : 'light', false);
   if (themeBtn) themeBtn.addEventListener('click', function () { toggleTheme(themeBtn); });
 
-  // Follow OS changes unless the visitor explicitly picked a theme.
-  var darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
-  var onSchemeChange = function (e) {
-    var saved = null;
-    try { saved = localStorage.getItem('theme'); } catch (err) { /* ignore */ }
-    if (!saved) applyTheme(e.matches ? 'dark' : 'light', false);
-  };
-  if (darkQuery.addEventListener) darkQuery.addEventListener('change', onSchemeChange);
-
   /* ------------------------------------------------------------------ */
   /* Header + mobile menu + active section                               */
   /* ------------------------------------------------------------------ */
   var header = $('.site-header');
-  var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 8); };
+  var onScroll = function () {
+    header.classList.toggle('is-scrolled', window.scrollY > 8);
+    if (navLinks && navLinks.length) updateSection();
+  };
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
@@ -96,10 +90,14 @@
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     $('.ms', menuBtn).textContent = open ? 'close' : 'menu';
+    if (open && matchMedia('(max-width: 940px)').matches) $('a', nav).focus();
   }
   if (menuBtn && nav) {
     menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('is-open')); });
     nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('focusin', function (e) {
+      if (nav.classList.contains('is-open') && !nav.contains(e.target) && e.target !== menuBtn) setMenu(false);
+    });
     document.addEventListener('click', function (e) {
       if (nav.classList.contains('is-open') && !nav.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false);
     });
@@ -109,18 +107,23 @@
   }
 
   var navLinks = $$('.site-nav a[href^="#"]');
-  if ('IntersectionObserver' in window) {
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        var id = entry.target.id;
-        navLinks.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === '#' + id); });
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    ['home', 'about', 'experience', 'projects', 'contact'].forEach(function (id) {
-      var section = document.getElementById(id);
-      if (section) spy.observe(section);
+  var activeSection;
+  function updateSection() {
+    var current = navLinks.filter(function (a) {
+      return $(a.hash).getBoundingClientRect().top <= window.innerHeight * .4;
+    }).pop();
+    if (window.scrollY + window.innerHeight >= root.scrollHeight - 2) current = navLinks[navLinks.length - 1];
+    if (current === activeSection) return;
+    activeSection = current;
+    navLinks.forEach(function (a) {
+      a.classList.toggle('is-active', a === current);
+      if (a === current) a.setAttribute('aria-current', 'location');
+      else a.removeAttribute('aria-current');
     });
+  }
+  if (navLinks.length) {
+    updateSection();
+    window.addEventListener('resize', updateSection);
   }
 
   /* ------------------------------------------------------------------ */
@@ -154,7 +157,7 @@
     }
     requestAnimationFrame(tick);
   }
-  var counters = $$('[data-count]');
+  var counters = $$('.glance [data-count], .migrate-stats [data-count]');
   if (counters.length && 'IntersectionObserver' in window && !reduceMotion.matches) {
     var counterObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
@@ -242,8 +245,7 @@
     var past = [];
     var pastIndex = 0;
     var expanded = 'auto';
-    var introDone = false;
-    var finishIntro = null;
+    var submitTimer = null;
     var typingTimer = null;
     var INTRO = "SELECT name, role, superpower\n  FROM engineers\n WHERE handle = 'elanalina';";
 
@@ -259,18 +261,13 @@
     function trim() { while (screen.children.length > 60) screen.removeChild(screen.firstChild); }
     function announce(text) { if (status) status.textContent = text; }
 
-    function echoLines(block, text, withCaret) {
+    function echoLines(block, text) {
       block.textContent = '';
       var lines = text.split('\n');
       lines.forEach(function (line, i) {
         var row = el('div', 'cline');
         row.appendChild(el('span', 'cps', i === 0 ? 'resume=>' : 'resume->'));
         var code = highlightInto(el('code', 'ccode'), line);
-        if (withCaret && i === lines.length - 1) {
-          var caret = el('span', 'caret');
-          caret.setAttribute('aria-hidden', 'true');
-          code.appendChild(caret);
-        }
         row.appendChild(code);
         block.appendChild(row);
       });
@@ -278,7 +275,7 @@
 
     function echo(text) {
       var block = el('div', 'cecho');
-      echoLines(block, text, false);
+      echoLines(block, text);
       screen.appendChild(block);
     }
 
@@ -439,11 +436,13 @@
       execute(q);
     }
 
-    function cancelIntro() { if (!introDone && finishIntro) finishIntro(); }
+    function cancelTyping() {
+      clearInterval(typingTimer);
+      clearTimeout(submitTimer);
+    }
 
     function typeAndRun(query) {
-      cancelIntro();
-      clearInterval(typingTimer);
+      cancelTyping();
       if (reduceMotion.matches) { input.value = ''; submit(query); return; }
       var i = 0;
       var step = Math.max(8, Math.min(24, 900 / query.length));
@@ -454,55 +453,20 @@
         input.scrollLeft = input.scrollWidth;
         if (i >= query.length) {
           clearInterval(typingTimer);
-          setTimeout(function () { input.value = ''; submit(query); }, 140);
+          submitTimer = setTimeout(function () { input.value = ''; submit(query); }, 140);
         }
       }, step);
     }
 
-    function intro() {
-      screen.textContent = '';
-      banner();
-      if (reduceMotion.matches) {
-        introDone = true;
-        remember(INTRO);
-        echo(INTRO);
-        execute(INTRO);
-        return;
-      }
-      var block = el('div', 'cecho');
-      block.setAttribute('aria-hidden', 'true');
-      screen.appendChild(block);
-      var i = 0;
-      var timer = null;
-      echoLines(block, '', true);
-      finishIntro = function () {
-        if (introDone) return;
-        introDone = true;
-        clearTimeout(timer);
-        echoLines(block, INTRO, false);
-        block.removeAttribute('aria-hidden');
-        remember(INTRO);
-        execute(INTRO);
-      };
-      function tick() {
-        i++;
-        echoLines(block, INTRO.slice(0, i), true);
-        if (i >= INTRO.length) { timer = setTimeout(finishIntro, 380); return; }
-        var ch = INTRO.charAt(i - 1);
-        timer = setTimeout(tick, ch === '\n' ? 260 : 26 + Math.random() * 42);
-      }
-      timer = setTimeout(tick, 650);
-    }
-
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      cancelIntro();
-      clearInterval(typingTimer);
+      cancelTyping();
       var q = input.value;
       input.value = '';
       submit(q);
     });
-    input.addEventListener('focus', cancelIntro);
+    input.addEventListener('input', cancelTyping);
+    input.addEventListener('focus', cancelTyping);
     input.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowUp') {
         if (!past.length) return;
@@ -523,26 +487,21 @@
       }
     });
     $$('.chip[data-query]').forEach(function (chip) {
-      chip.addEventListener('click', function () { typeAndRun(chip.getAttribute('data-query')); });
+      chip.addEventListener('click', function () {
+        typeAndRun(chip.getAttribute('data-query'));
+        if (screen.getBoundingClientRect().bottom > innerHeight) {
+          screen.scrollIntoView({ block: 'center', behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+        }
+      });
     });
 
-    // Start the typing intro once the console is on screen.
-    if ('IntersectionObserver' in window) {
-      var started = false;
-      var watcher = new IntersectionObserver(function (entries) {
-        if (!started && entries.some(function (e) { return e.isIntersecting; })) {
-          started = true;
-          watcher.disconnect();
-          intro();
-        }
-      }, { threshold: 0.3 });
-      watcher.observe(screen);
-    } else {
-      intro();
-    }
+    // The example is ready even when the lab opens via a deep link.
+    screen.textContent = '';
+    banner();
+    submit(INTRO);
 
     return {
-      focus: function () { cancelIntro(); input.focus(); },
+      focus: function () { input.focus({ preventScroll: true }); },
       run: typeAndRun,
     };
   }
@@ -561,8 +520,7 @@
   function initPalette() {
     var input = $('#palette-input');
     var list = $('#palette-list');
-    var hint = $('.kbd-hint');
-    if (hint) hint.textContent = isMac ? '⌘K' : 'Ctrl K';
+    if (paletteBtn) paletteBtn.title = isMac ? 'Search (⌘K)' : 'Search (Ctrl K)';
     if (paletteBtn) paletteBtn.setAttribute('aria-keyshortcuts', isMac ? 'Meta+K' : 'Control+K');
 
     var commands = [
@@ -571,14 +529,14 @@
       { id: 'projects', label: 'Go to Projects', group: 'section', icon: 'arrow_downward', keys: 'portfolio case studies', run: function () { scrollToHash('#projects'); } },
       { id: 'contact', label: 'Go to Contact', group: 'section', icon: 'arrow_downward', keys: 'hire email reach', run: function () { scrollToHash('#contact'); } },
       {
-        id: 'query', label: 'Run a SQL query on my résumé', group: 'console', icon: 'database', keys: 'sql select console terminal',
+        id: 'query', label: 'Run a SQL query on my résumé', group: 'console', icon: 'database', keys: 'sql lab select console terminal',
         run: function () {
-          if (!consoleApi) { window.location.href = ROOT + 'index.html#home'; return; }
-          scrollToHash('#top');
+          if (!consoleApi) { window.location.href = ROOT + 'index.html#lab'; return; }
+          scrollToHash('#lab');
           setTimeout(consoleApi.focus, reduceMotion.matches ? 0 : 450);
         },
       },
-      { id: 'cs1', label: 'Case study: Data Center Supply Chain Analytics', group: 'project', icon: 'arrow_forward', keys: 'ai chatbot insights dashboards maang', run: function () { window.location.href = ROOT + 'projects/data-center-analytics.html'; } },
+      { id: 'cs1', label: 'Case study: Data Center Supply Chain Analytics', group: 'project', icon: 'arrow_forward', keys: 'ai chatbot insights dashboards supply chain', run: function () { window.location.href = ROOT + 'projects/data-center-analytics.html'; } },
       { id: 'cs2', label: 'Case study: Enterprise Analytics QA', group: 'project', icon: 'arrow_forward', keys: 'testing quality screens kpi', run: function () { window.location.href = ROOT + 'projects/enterprise-analytics-qa.html'; } },
       { id: 'cs3', label: 'Case study: Data Integration & Migration', group: 'project', icon: 'arrow_forward', keys: 'etl postgresql migration tableau', run: function () { window.location.href = ROOT + 'projects/data-integration-migration.html'; } },
       {
@@ -593,6 +551,7 @@
       { id: 'github', label: 'Open GitHub', group: 'link', icon: 'arrow_outward', keys: 'code repos source', run: function () { window.open(GITHUB, '_blank', 'noopener'); } },
     ];
     var valueOf = function (v) { return typeof v === 'function' ? v() : v; };
+    var previousFocus;
     var items = [];
     var active = 0;
 
@@ -649,6 +608,7 @@
     }
 
     function open() {
+      previousFocus = document.activeElement;
       active = 0;
       input.value = '';
       render();
@@ -666,6 +626,12 @@
       if (e.key === 'ArrowDown') { e.preventDefault(); if (items.length) setActive((active + 1) % items.length); }
       else if (e.key === 'ArrowUp') { e.preventDefault(); if (items.length) setActive((active - 1 + items.length) % items.length); }
       else if (e.key === 'Enter') { e.preventDefault(); if (items[active]) runCommand(items[active]); }
+    });
+    $('.palette__close', palette).addEventListener('click', close);
+    palette.addEventListener('close', function () {
+      if (document.activeElement === document.body && previousFocus && previousFocus.isConnected) {
+        previousFocus.focus({ preventScroll: true });
+      }
     });
     palette.addEventListener('click', function (e) { if (e.target === palette) close(); });
     if (paletteBtn) paletteBtn.addEventListener('click', open);
@@ -685,7 +651,7 @@
 
   /* A little hello for anyone who opens DevTools. */
   if (window.console && console.log) {
-    console.log('%cHi there, fellow developer!', 'font: 600 14px/1.6 system-ui, sans-serif; color: #A9411C');
-    console.log('%cThis site is plain HTML, CSS & JS. Try SELECT * FROM skills; in the console up top.', 'color: #76655A');
+    console.log('%cHi there, fellow developer!', 'font: 600 14px/1.6 system-ui, sans-serif; color: #892746');
+    console.log('%cThis site is plain HTML, CSS & JS. Try SELECT * FROM skills; in the SQL Lab.', 'color: #745762');
   }
 })();

@@ -1,5 +1,5 @@
 /*
- * The résumé "database" behind the SQL console in the hero.
+ * The résumé tables behind the interactive SQL Lab.
  * Each table has a short description, column names and rows.
  * Edit freely: the console picks up changes automatically.
  */
@@ -26,9 +26,9 @@ window.RESUME_DB = {
     description: 'Selected case studies (clients kept confidential)',
     columns: ['name', 'client', 'role', 'highlight'],
     rows: [
-      ['Global Data Center Supply Chain Analytics', 'MAANG technology company', 'Analytics consultant', 'real-time KPI dashboards with an AI chatbot + AI insights'],
+      ['Global Data Center Supply Chain Analytics', 'Technology client', 'Analytics consultant', 'real-time KPI dashboards with an AI chatbot + AI insights'],
       ['Enterprise Analytics: Functional & QA', 'Global heavy-equipment manufacturer', 'Functional & QA consultant', 'defects resolved across 15 analytics screens'],
-      ['Enterprise Data Integration & Migration', 'Fortune Global 100 PC & printing company', 'Data engineer', '100M+ records migrated, ETL 70% faster'],
+      ['Enterprise Data Integration & Migration', 'Fortune Global 100 PC & printing company', 'Data engineer', '100M+ records migrated, ETL cut from 8.5 h to 2 h'],
     ],
   },
 
@@ -83,7 +83,7 @@ window.RESUME_DB = {
     description: 'Results I am proud of',
     columns: ['metric', 'value', 'context'],
     rows: [
-      ['ETL runtime reduction', '70%', '8.5 h -> 2 h via indexing, partitioning & tuning'],
+      ['ETL runtime reduction', '70%+', '8.5 h -> 2 h via indexing, partitioning & tuning'],
       ['Records migrated', '100M+', 'SQL Server -> PostgreSQL, 100% integrity'],
       ['Pipeline data integrity', '99.9%', 'Azure Data Factory + Data Lake Storage'],
       ['Discrepancies resolved', '95%+', 'large-dataset validation'],

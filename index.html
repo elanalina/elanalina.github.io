@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Elanaliina Elanchezhiyan — Senior Data Engineer</title>
-  <meta name="description" content="Senior data engineer with 5+ years of experience building SQL &amp; Python ETL pipelines, large data migrations and AI-powered dashboards teams can trust. 70% faster ETL, 100M+ records migrated with 100% integrity.">
+  <meta name="description" content="Senior data engineer with 5+ years of experience building SQL &amp; Python ETL pipelines, large data migrations and AI-powered dashboards teams can trust. Over 70% lower ETL runtime, 100M+ records migrated with 100% integrity.">
   <meta name="author" content="Elanaliina Elanchezhiyan">
   <link rel="canonical" href="https://elanalina.github.io/">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F7F0E6">
+  <meta name="theme-color" content="#FFF1F4">
 
   <!-- Social previews -->
   <meta property="og:type" content="profile">
@@ -17,35 +17,34 @@
   <meta property="og:site_name" content="Elanaliina Elanchezhiyan">
   <meta property="og:url" content="https://elanalina.github.io/">
   <meta property="og:title" content="Elanaliina Elanchezhiyan — Senior Data Engineer">
-  <meta property="og:description" content="I turn messy, multi-source data into fast pipelines and AI-powered dashboards teams can trust. Come query my résumé in SQL.">
-  <meta property="og:image" content="https://elanalina.github.io/assets/img/og-image.jpg">
+  <meta property="og:description" content="Explore my work in SQL, data migration and AI-assisted dashboards, or run a query on my résumé.">
+  <meta property="og:image" content="https://elanalina.github.io/assets/img/og-image.jpg?v=blush1">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Elanaliina Elanchezhiyan, Senior Data Engineer, next to a SQL console querying a résumé">
+  <meta property="og:image:alt" content="Elanaliina Elanchezhiyan, Senior Data Engineer, with a peony rendered in rose ink">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Elanaliina Elanchezhiyan — Senior Data Engineer">
-  <meta name="twitter:description" content="I turn messy, multi-source data into fast pipelines and AI-powered dashboards teams can trust. Come query my résumé in SQL.">
-  <meta name="twitter:image" content="https://elanalina.github.io/assets/img/og-image.jpg">
+  <meta name="twitter:description" content="Explore my work in SQL, data migration and AI-assisted dashboards, or run a query on my résumé.">
+  <meta name="twitter:image" content="https://elanalina.github.io/assets/img/og-image.jpg?v=blush1">
 
-  <link rel="icon" href="assets/img/favicon-48.png" type="image/png" sizes="48x48">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="icon" href="assets/img/favicon-48.png?v=blush1" type="image/png" sizes="48x48">
+  <link rel="icon" href="assets/img/favicon.svg?v=blush1" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=blush1">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,0..100,0..1;1,9..144,300..800,0..100,0..1&amp;family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,300..500,0..1,0&amp;icon_names=api,arrow_back,arrow_downward,arrow_forward,arrow_outward,bar_chart,bolt,bug_report,chat_bubble,check,checklist,close,content_copy,dark_mode,dashboard,data_object,database,description,donut_large,event_repeat,fact_check,filter_alt,functions,inventory_2,keyboard_return,light_mode,lock,mail,menu,merge,monitoring,pivot_table_chart,query_stats,rule,schema,search,send,show_chart,smart_toy,speed,storage,swap_horiz,sync_alt,table_chart,task_alt,timer,touch_app,trending_down,tune,verified,verified_user,view_quilt,wand_stars&amp;display=block">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preload" href="assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrumentsans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=blush1">
 
   <script>
-    /* Pick the theme before first paint: ?theme= param, then saved choice, then the OS setting. */
+    /* Pick the theme before first paint: ?theme= param, then saved choice, then the default blush palette. */
     (function () {
       var root = document.documentElement, theme;
       try {
         theme = new URLSearchParams(location.search).get('theme') || localStorage.getItem('theme');
       } catch (e) {}
       if (theme !== 'dark' && theme !== 'light') {
-        theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        theme = 'light';
       }
       root.setAttribute('data-theme', theme);
       root.classList.add('js');
@@ -70,9 +69,10 @@
   }
   </script>
 
-  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/bloom.js" defer></script>
+  <script src="assets/js/data.js?v=blush1" defer></script>
   <script src="assets/js/sql.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=blush1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -81,30 +81,28 @@
   <!-- ============================== Header ============================== -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Elanaliina Elanchezhiyan, back to top">
-        <span class="brand__mark" aria-hidden="true">e</span>
-        <span class="brand__name" aria-hidden="true">elanaliina<span class="brand__dot">.</span></span>
+      <a class="brand" href="#top" aria-label="Elanaliina Elanchezhiyan, home">
+        <span>Elanaliina</span>
+        <svg viewBox="0 0 160 18" aria-hidden="true"><path d="M7 15 Q62 2 151 5 C159 6 129 7 111 10" fill="none" stroke="currentColor" stroke-linecap="round"/></svg>
       </a>
-
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About me</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#lab">SQL Lab</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li><a href="Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
         </ul>
       </nav>
-
       <div class="header-actions">
-        <button class="kbd-btn" id="palette-open" type="button" aria-label="Open command palette" aria-haspopup="dialog">
+        <button class="icon-btn" id="palette-open" type="button" aria-label="Search the portfolio" title="Search (Ctrl or ⌘ + K)" aria-haspopup="dialog">
           <span class="ms" aria-hidden="true">search</span>
-          <kbd class="kbd-hint">⌘K</kbd>
         </button>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">
           <span class="ms theme-icon theme-icon--dark" aria-hidden="true">dark_mode</span>
           <span class="ms theme-icon theme-icon--light" aria-hidden="true">light_mode</span>
         </button>
+        <a class="header-resume" href="Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Résumé <span class="ms" aria-hidden="true">arrow_outward</span></a>
         <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
           <span class="ms" aria-hidden="true">menu</span>
         </button>
@@ -113,34 +111,224 @@
   </header>
 
   <main id="main">
-    <!-- ============================== Hero ============================== -->
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero__glow" aria-hidden="true"></div>
       <div class="container hero__grid">
         <div class="hero__intro">
-          <p class="hero__hello reveal">
-            <img class="hero__avatar" src="assets/img/elanaliina.jpg" alt="" width="44" height="44">
-            <span>Hi, I'm</span>
-          </p>
-          <h1 class="hero__title reveal" id="hero-title" style="--d: .08s">
-            <span class="hero__first">Elanaliina</span>
-            <span class="hero__last">Elanchezhiyan<span class="accent-dot">.</span></span>
-          </h1>
-          <p class="hero__lede reveal" style="--d: .16s">
-            A senior data engineer with 5+ years of turning messy, multi-source data into fast pipelines and AI-powered dashboards that teams can
-            <span class="squiggle">trust<svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M2 8.5 C 14 3, 24 3, 36 7.5 S 60 11.5, 72 6.5 S 92 2.5, 98 6"/></svg></span>.
-          </p>
-          <p class="hero__meta reveal" style="--d: .22s">
-            <span>Senior Data Engineer</span><span aria-hidden="true">/</span><span>MAANG contractor</span><span aria-hidden="true">/</span><span>ML practitioner</span><span aria-hidden="true">/</span><span>Generative AI explorer</span>
-          </p>
-          <div class="hero__cta reveal" style="--d: .28s">
-            <a class="btn btn--primary" href="#projects">See my work <span class="ms" aria-hidden="true">arrow_downward</span></a>
-            <a class="btn btn--ghost" href="Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Resume <span class="ms" aria-hidden="true">description</span></a>
-            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          <p class="eyebrow role">Senior Data Engineer</p>
+          <h1 class="hero__title" id="hero-title">Elanaliina <em>Elanchezhiyan</em></h1>
+          <p class="hero__lede">I’ve spent 5+ years at <strong>Accenture</strong> building data pipelines and analytics dashboards. Today I help supply chain teams explore their data in plain English.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">View projects <span class="ms" aria-hidden="true">arrow_downward</span></a>
+            <a class="text-link" href="#lab"><span class="prompt-mark" aria-hidden="true">&gt;_</span>Query my résumé</a>
           </div>
         </div>
+        <figure class="bloom">
+          <div class="bloom__plate">
+            <img class="engraving" width="930" height="848" src="assets/img/peony.webp" fetchpriority="high" alt="A peony etched in rose ink, its outer petals dissolving into dots.">
+            <canvas class="engraving" aria-hidden="true"></canvas>
+          </div>
+          <figcaption>
+            <span class="fig-no">Fig. 01</span>
+            <output>Data in bloom</output>
+            <button class="plot-toggle" type="button" aria-describedby="plot-description" hidden>Plot as dots</button>
+            <span class="sr-only" id="plot-description">Switch between the original illustration and a plot where each dot’s area represents how dark that spot is.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
 
-        <div class="hero__console reveal" style="--d: .2s">
+    <section class="impact" aria-label="Impact in numbers">
+      <div class="container">
+        <ul class="impact__grid">
+          <li class="impact__item">
+            <span class="impact__num"><span data-count="70">70</span><small>%+</small></span>
+            <span class="impact__label">shorter ETL runtime</span>
+            <span class="impact__ctx">From 8.5 hours to 2 hours</span>
+          </li>
+          <li class="impact__item">
+            <span class="impact__num"><span data-count="100">100</span><small>M+</small></span>
+            <span class="impact__label">records migrated</span>
+            <span class="impact__ctx">SQL Server to PostgreSQL</span>
+          </li>
+          <li class="impact__item">
+            <span class="impact__num"><span data-count="99.9">99.9</span><small>%</small></span>
+            <span class="impact__label">data integrity</span>
+            <span class="impact__ctx">Across Azure data pipelines</span>
+          </li>
+          <li class="impact__item">
+            <span class="impact__num"><span data-count="50">50</span><small>+</small></span>
+            <span class="impact__label">scripts optimized</span>
+            <span class="impact__ctx">Reviewed and tuned for speed</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title" id="projects-title">Selected <em>projects</em></h2>
+          <p>Three case studies, illustrated with sample data.</p>
+        </header>
+        <div class="cases">
+          <article class="case reveal" aria-labelledby="case-1-title">
+            <div class="plate"><img class="engraving" src="assets/img/data-center.webp" width="960" height="640" alt="" loading="lazy" style="view-transition-name: plate-1"></div>
+            <p class="case__client"><span>01</span> Supply chain analytics</p>
+            <h3 class="case__title" id="case-1-title" style="view-transition-name: case-title-1"><a class="case__link" href="projects/data-center-analytics.html">Global Data Center Supply Chain Analytics</a></h3>
+            <p class="case__summary">I replaced spreadsheets with interactive dashboards, then added a chatbot and a reusable prompt for chart insights.</p>
+            <span class="case__cta" aria-hidden="true">View case study <span class="ms">arrow_forward</span></span>
+          </article>
+          <article class="case reveal" aria-labelledby="case-2-title">
+            <div class="plate"><img class="engraving" src="assets/img/lens.webp" width="960" height="640" alt="" loading="lazy" style="view-transition-name: plate-2"></div>
+            <p class="case__client"><span>02</span> Data quality</p>
+            <h3 class="case__title" id="case-2-title" style="view-transition-name: case-title-2"><a class="case__link" href="projects/enterprise-analytics-qa.html">Enterprise Analytics: Functional &amp; QA</a></h3>
+            <p class="case__summary">I traced metrics from source tables to the interface and worked with developers to resolve defects across 15 analytics screens.</p>
+            <span class="case__cta" aria-hidden="true">View case study <span class="ms">arrow_forward</span></span>
+          </article>
+          <article class="case reveal" aria-labelledby="case-3-title">
+            <div class="plate"><img class="engraving" src="assets/img/migration.webp" width="960" height="640" alt="" loading="lazy" style="view-transition-name: plate-3"></div>
+            <p class="case__client"><span>03</span> Data engineering</p>
+            <h3 class="case__title" id="case-3-title" style="view-transition-name: case-title-3"><a class="case__link" href="projects/data-integration-migration.html">Enterprise Data Integration &amp; Migration</a></h3>
+            <p class="case__summary">I led the move of 100M+ records from SQL Server to PostgreSQL and cut ETL runtime from 8.5 hours to 2 hours.</p>
+            <span class="case__cta" aria-hidden="true">View case study <span class="ms">arrow_forward</span></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <figure class="portrait reveal">
+          <div class="portrait__frame">
+            <img src="assets/img/elanaliina.jpg" alt="Elanaliina Elanchezhiyan" width="524" height="523" loading="lazy">
+          </div>
+          <figcaption>Elanaliina Elanchezhiyan</figcaption>
+        </figure>
+        <div class="about__content">
+          <h2 class="section-title" id="about-title">About <em>me</em></h2>
+          <div class="prose">
+            <p>I like being able to trace a number on a dashboard all the way back to the records behind it. Sometimes the most useful question is a simple one: are we counting individual items, or groups of items?</p>
+            <p>At Accenture, I work on supply chain analytics for a technology client. I write SQL, automate weekly snapshots and design dashboards. I also integrated a chatbot that answers questions about the data and the dashboard itself.</p>
+            <p>Earlier projects took me from Python and SQL pipelines to database migrations, testing and Power BI reporting.</p>
+          </div>
+          <details class="toolkit">
+            <summary>Technical toolkit</summary>
+            <dl class="toolkit__list">
+              <div class="toolkit__row">
+                <dt>Current client</dt>
+                <dd><ul class="chips"><li>≈ BigQuery</li><li>≈ Looker</li><li>≈ Cloud Composer</li><li>≈ Git</li></ul><p class="toolkit__note">≈ marks the closest public equivalent of a proprietary tool I use today.</p></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>SQL craft</dt>
+                <dd><ul class="chips"><li>Complex queries</li><li>Window functions</li><li>CTEs</li><li>Indexing</li><li>Query optimization</li><li>Stored procedures</li><li>Views &amp; functions</li></ul></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Languages</dt>
+                <dd><ul class="chips"><li>SQL</li><li>GoogleSQL</li><li>Python</li><li>pandas</li><li>NumPy</li><li>SQLAlchemy</li><li>pyodbc</li><li>psycopg2</li><li>requests</li></ul></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Databases</dt>
+                <dd><ul class="chips"><li>BigQuery</li><li>PostgreSQL</li><li>SQL Server</li><li>MySQL</li><li>Snowflake</li><li>Oracle DB</li></ul></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Pipelines</dt>
+                <dd><ul class="chips"><li>ETL workflows</li><li>Azure Data Factory</li><li>Azure Data Lake Storage</li><li>Web data extraction</li></ul></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Visualization</dt>
+                <dd><ul class="chips"><li>Power BI</li><li>Tableau</li></ul></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Generative AI</dt>
+                <dd><ul class="chips"><li>AI chatbots</li><li>Prompt engineering</li><li>Reusable prompt templates</li><li>AI chart insights</li></ul></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Quality &amp; delivery</dt>
+                <dd><ul class="chips"><li>Data quality &amp; integrity</li><li>Data governance</li><li>Selenium</li><li>Robot Framework</li><li>Azure DevOps</li></ul></dd>
+              </div>
+            </dl>
+          </details>
+
+          <details class="education">
+            <summary>Education</summary>
+            <ul class="edu">
+              <li>
+                <span class="edu__years">2022 – 2024</span>
+                <span class="edu__degree">MBA, Human Resource Management</span>
+                <span class="edu__school">Alagappa University</span>
+              </li>
+              <li>
+                <span class="edu__years">2017 – 2021</span>
+                <span class="edu__degree">B.Tech, Computer Science &amp; Engineering</span>
+                <span class="edu__school">SASTRA Deemed University</span>
+              </li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="container split">
+        <header class="split__head">
+          <h2 class="section-title" id="experience-title">Work <em>experience</em></h2>
+          <a class="text-link" href="Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Full résumé (PDF) <span class="ms" aria-hidden="true">arrow_outward</span></a>
+        </header>
+
+        <ol class="timeline">
+          <li class="job job--current reveal">
+            <p class="job__when"><time datetime="2025-05">May 2025</time><span aria-hidden="true">→</span><span class="job__now">Present</span></p>
+            <h3 class="job__title">Data Engineering Senior Analyst</h3>
+            <p class="job__org">Accenture</p>
+            <ul class="job__points">
+              <li>Design SQL tables, automate refresh workflows and build dashboards on the client's proprietary platforms, comparable to <span class="hl">BigQuery, Cloud Composer and Looker</span>.</li>
+              <li>Integrated an <span class="hl">AI chatbot</span> into dashboards so people can ask questions about the data, and added <span class="hl">AI chart insights</span> powered by a reusable prompt template.</li>
+              <li>Automate data ingestion and check that reports use up-to-date source data.</li>
+              <li>On earlier projects, I built SQL and Python ETL workflows and automated regression tests with Selenium and Robot Framework. I resolved <span class="hl">95%+ of discrepancies</span> in large datasets and optimized <span class="hl">50+ scripts</span>.</li>
+            </ul>
+          </li>
+
+          <li class="job reveal">
+            <p class="job__when"><time datetime="2021-08">Aug 2021</time><span aria-hidden="true">→</span><time datetime="2025-04">Apr 2025</time></p>
+            <h3 class="job__title">Data Analyst</h3>
+            <p class="job__org">Accenture</p>
+            <ul class="job__points">
+              <li>Developed PostgreSQL tables, views, stored procedures and complex joins that improved data quality and processing efficiency.</li>
+              <li>Created <span class="hl">10+ Power BI dashboards</span> for client reporting.</li>
+              <li>Managed Azure Data Factory pipelines and Data Lake Storage with <span class="hl">99.9% data integrity</span>.</li>
+            </ul>
+          </li>
+
+          <li class="job reveal">
+            <p class="job__when"><time datetime="2021-02">Feb 2021</time><span aria-hidden="true">→</span><time datetime="2021-08">Aug 2021</time></p>
+            <h3 class="job__title">Business Analyst Intern</h3>
+            <p class="job__org">Bridgei2i Analytics Solutions <span class="job__aside">(now part of Accenture)</span></p>
+            <ul class="job__points">
+              <li>Built dynamic SQL calculations with variables to surface KPI trends.</li>
+              <li>Cleaned and transformed <span class="hl">100K+ rows</span> of structured data in Excel for reporting and insights.</li>
+              <li>Built foundations in Python, SQL, statistics and business visualization, and delivered a case-study presentation.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section lab" id="lab" aria-labelledby="lab-title">
+      <div class="container split">
+        <header class="split__head">
+          <p class="eyebrow role">SQL Lab</p>
+          <h2 class="section-title" id="lab-title">Query my <em>résumé</em></h2>
+          <p>I turned my résumé into eight small tables. Pick a query or write your own SQL to explore my experience. It runs right here in your browser.</p>
+          <div class="console-chips">
+            <span class="console-chips__label">Try a query:</span>
+            <button class="chip" type="button" data-query="SELECT * FROM skills WHERE category = 'Databases';">databases</button>
+            <button class="chip" type="button" data-query="SELECT title, company, start_date FROM experience ORDER BY start_date DESC;">experience</button>
+            <button class="chip" type="button" data-query="SELECT metric, value FROM impact WHERE value > 50;">impact</button>
+            <button class="chip" type="button" data-query="SELECT * FROM ai_features;">AI features</button>
+            <button class="chip" type="button" data-query="\dt">list tables</button>
+          </div>
+        </header>
+        <div class="lab__terminal">
           <div class="console-stage">
             <div class="console" id="console">
               <div class="console__bar">
@@ -177,292 +365,15 @@
               <p class="sr-only" id="console-status" aria-live="polite"></p>
             </div>
           </div>
-          <div class="console-chips">
-            <span class="console-chips__label">Try a query:</span>
-            <button class="chip" type="button" data-query="SELECT * FROM skills WHERE category = 'Databases';">skills</button>
-            <button class="chip" type="button" data-query="SELECT title, company, start_date FROM experience ORDER BY start_date DESC;">experience</button>
-            <button class="chip" type="button" data-query="SELECT metric, value FROM impact WHERE value > 50;">impact</button>
-            <button class="chip" type="button" data-query="SELECT * FROM ai_features;">ai features</button>
-            <button class="chip" type="button" data-query="\dt">\dt</button>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============================== Impact ============================== -->
-    <section class="impact" aria-label="Impact in numbers">
-      <div class="container">
-        <ul class="impact__grid">
-          <li class="impact__item reveal">
-            <span class="impact__num"><span data-count="70">70</span><small>%</small></span>
-            <span class="impact__label">faster ETL runs</span>
-            <span class="impact__ctx">8.5 h → 2 h with indexing, partitioning and query tuning</span>
-          </li>
-          <li class="impact__item reveal" style="--d: .08s">
-            <span class="impact__num"><span data-count="100">100</span><small>M+</small></span>
-            <span class="impact__label">records migrated</span>
-            <span class="impact__ctx">SQL Server → PostgreSQL with 100% data integrity</span>
-          </li>
-          <li class="impact__item reveal" style="--d: .16s">
-            <span class="impact__num"><span data-count="99.9">99.9</span><small>%</small></span>
-            <span class="impact__label">data integrity</span>
-            <span class="impact__ctx">across Azure Data Factory pipelines</span>
-          </li>
-          <li class="impact__item reveal" style="--d: .24s">
-            <span class="impact__num"><span data-count="50">50</span><small>+</small></span>
-            <span class="impact__label">scripts optimized</span>
-            <span class="impact__ctx">reviewed and tuned for performance</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============================== About ============================== -->
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="container about__grid">
-        <div class="about__portrait reveal">
-          <figure class="portrait">
-            <div class="portrait__frame">
-              <img src="assets/img/elanaliina.jpg" alt="Portrait of Elanaliina Elanchezhiyan" width="524" height="523" loading="lazy" decoding="async">
-            </div>
-            <figcaption class="portrait__caption"><code><span class="tok-kw">SELECT</span> photo <span class="tok-kw">FROM</span> me<span class="tok-punct">;</span></code></figcaption>
-          </figure>
-        </div>
-
-        <div class="about__content">
-          <p class="eyebrow reveal"><span>01</span>About</p>
-          <h2 class="section-title reveal" id="about-title">I make data <em>dependable</em>.</h2>
-          <div class="prose reveal">
-            <p>I'm a data engineer who cares about the parts of data work everything else depends on: clean schemas, well-tested transformations, and queries that finish in minutes, not hours.</p>
-            <p>For 5+ years, since 2021, I've been with <strong>Accenture</strong>, building analytics for some of the world's largest companies: a MAANG technology company, a Fortune Global 100 PC &amp; printing company and a global heavy-equipment manufacturer. Day to day that means SQL and Python ETL, large data migrations, automated data-quality checks and dashboards people actually use. Lately that includes generative AI: a chatbot that answers questions about the data, and AI-written chart insights.</p>
-            <p>My current client runs on its own proprietary data platforms. The closest public equivalents are BigQuery, Looker and Cloud Composer. Before that I worked mainly with PostgreSQL, SQL Server, Azure and Power BI.</p>
-            <p>I studied Computer Science &amp; Engineering at SASTRA, added an MBA along the way, and I keep going deeper into machine learning and generative AI.</p>
-          </div>
-
-          <div class="toolkit reveal">
-            <h3 class="mini-title">Toolkit</h3>
-            <dl class="toolkit__list">
-              <div class="toolkit__row">
-                <dt>Current client</dt>
-                <dd><ul class="chips"><li>≈ BigQuery</li><li>≈ Looker</li><li>≈ Cloud Composer</li><li>≈ Git</li></ul><p class="toolkit__note">≈ marks the closest public equivalent of a proprietary tool I use today.</p></dd>
-              </div>
-              <div class="toolkit__row">
-                <dt>SQL craft</dt>
-                <dd><ul class="chips"><li>Complex queries</li><li>Window functions</li><li>CTEs</li><li>Indexing</li><li>Query optimization</li><li>Stored procedures</li><li>Views &amp; functions</li></ul></dd>
-              </div>
-              <div class="toolkit__row">
-                <dt>Languages</dt>
-                <dd><ul class="chips"><li>SQL</li><li>GoogleSQL</li><li>Python</li><li>pandas</li><li>NumPy</li><li>SQLAlchemy</li><li>pyodbc</li><li>psycopg2</li><li>requests</li></ul></dd>
-              </div>
-              <div class="toolkit__row">
-                <dt>Databases</dt>
-                <dd><ul class="chips"><li>BigQuery</li><li>PostgreSQL</li><li>SQL Server</li><li>MySQL</li><li>Snowflake</li><li>Oracle DB</li></ul></dd>
-              </div>
-              <div class="toolkit__row">
-                <dt>Pipelines</dt>
-                <dd><ul class="chips"><li>ETL workflows</li><li>Azure Data Factory</li><li>Azure Data Lake Storage</li><li>Web data extraction</li></ul></dd>
-              </div>
-              <div class="toolkit__row">
-                <dt>Visualization</dt>
-                <dd><ul class="chips"><li>Power BI</li><li>Tableau</li></ul></dd>
-              </div>
-              <div class="toolkit__row">
-                <dt>Generative AI</dt>
-                <dd><ul class="chips"><li>AI chatbots</li><li>Prompt engineering</li><li>Reusable prompt templates</li><li>AI chart insights</li></ul></dd>
-              </div>
-              <div class="toolkit__row">
-                <dt>Quality &amp; delivery</dt>
-                <dd><ul class="chips"><li>Data quality &amp; integrity</li><li>Data governance</li><li>Selenium</li><li>Robot Framework</li><li>Azure DevOps</li></ul></dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="education reveal">
-            <h3 class="mini-title">Education</h3>
-            <ul class="edu">
-              <li>
-                <span class="edu__years">2022 – 2024</span>
-                <span class="edu__degree">MBA, Human Resource Management</span>
-                <span class="edu__school">Alagappa University</span>
-              </li>
-              <li>
-                <span class="edu__years">2017 – 2021</span>
-                <span class="edu__degree">B.Tech, Computer Science &amp; Engineering</span>
-                <span class="edu__school">SASTRA Deemed University</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================== Experience ============================== -->
-    <section class="section experience" id="experience" aria-labelledby="experience-title">
-      <div class="container split">
-        <header class="split__head">
-          <p class="eyebrow reveal"><span>02</span>Experience</p>
-          <h2 class="section-title reveal" id="experience-title">Making data <em>flow</em> since 2021.</h2>
-          <p class="section-lede reveal">From an analytics internship to owning ETL, migration and data-quality work for global clients, all within the Accenture family.</p>
-          <p class="reveal" style="--d: .12s; margin-top: 22px;"><a class="btn btn--ghost" href="Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Download ATS résumé (PDF) <span class="ms" aria-hidden="true">description</span></a></p>
-        </header>
-
-        <ol class="timeline">
-          <li class="job job--current reveal">
-            <span class="job__node" aria-hidden="true"></span>
-            <p class="job__when"><time datetime="2025-05">May 2025</time><span aria-hidden="true">→</span><span class="job__now">Present</span></p>
-            <h3 class="job__title">Data Engineering Senior Analyst</h3>
-            <p class="job__org">Accenture</p>
-            <ul class="job__points">
-              <li>Design SQL tables, automate refresh workflows and build dashboards on the client's proprietary platforms, comparable to <span class="hl">BigQuery, Cloud Composer and Looker</span>.</li>
-              <li>Integrated an <span class="hl">AI chatbot</span> into dashboards so people can ask questions about the data, and added <span class="hl">AI chart insights</span> powered by a reusable prompt template.</li>
-              <li>Automate data ingestion and data-freshness checks, with version-controlled, peer-reviewed code.</li>
-              <li>Earlier in this role: built SQL and Python ETL workflows, migrated records between systems, and automated regression tests with Selenium and Robot Framework. Resolved <span class="hl">95%+ of discrepancies</span> in large datasets and optimized <span class="hl">50+ scripts</span>.</li>
-            </ul>
-            <p class="job__stack">GoogleSQL · Data modeling · Dashboards · Generative AI · Prompt engineering</p>
-          </li>
-
-          <li class="job reveal">
-            <span class="job__node" aria-hidden="true"></span>
-            <p class="job__when"><time datetime="2021-08">Aug 2021</time><span aria-hidden="true">→</span><time datetime="2025-04">Apr 2025</time></p>
-            <h3 class="job__title">Data Analyst</h3>
-            <p class="job__org">Accenture</p>
-            <ul class="job__points">
-              <li>Developed PostgreSQL tables, views, stored procedures and complex joins that improved data quality and processing efficiency.</li>
-              <li>Created <span class="hl">10+ Power BI dashboards</span> tailored to client needs, making reporting faster and more insightful.</li>
-              <li>Managed Azure Data Factory pipelines and Data Lake Storage with <span class="hl">99.9% data integrity</span>.</li>
-            </ul>
-            <p class="job__stack">PostgreSQL · Power BI · Azure Data Factory · Data Lake Storage</p>
-          </li>
-
-          <li class="job reveal">
-            <span class="job__node" aria-hidden="true"></span>
-            <p class="job__when"><time datetime="2021-02">Feb 2021</time><span aria-hidden="true">→</span><time datetime="2021-08">Aug 2021</time></p>
-            <h3 class="job__title">Business Analyst Intern</h3>
-            <p class="job__org">Bridgei2i Analytics Solutions <span class="job__aside">(now part of Accenture)</span></p>
-            <ul class="job__points">
-              <li>Built dynamic SQL calculations with variables to surface KPI trends.</li>
-              <li>Cleaned and transformed <span class="hl">100K+ rows</span> of structured data in Excel for reporting and insights.</li>
-              <li>Built foundations in Python, SQL, statistics and business visualization, and delivered a case-study presentation.</li>
-            </ul>
-            <p class="job__stack">SQL · Excel · Python · Statistics</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============================== Projects ============================== -->
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow reveal"><span>03</span>Projects &amp; portfolio</p>
-          <h2 class="section-title reveal" id="projects-title">Selected <em>case studies</em>.</h2>
-          <p class="section-lede reveal">Client names stay confidential. The pipelines, the problems and the results are real. Open any project for a visual walkthrough.</p>
-        </header>
-
-        <div class="cases">
-          <!-- Case 01 -->
-          <article class="case reveal" aria-labelledby="case-1-title">
-            <span class="case__index" aria-hidden="true">01</span>
-            <div class="case__text">
-              <p class="case__client">MAANG technology company</p>
-              <h3 class="case__title" id="case-1-title" style="view-transition-name: case-title-1"><a class="case__link" href="projects/data-center-analytics.html">Global Data Center Supply Chain Analytics</a></h3>
-              <p class="case__role">Role · Analytics consultant</p>
-              <p class="case__summary">Analytics for global data center operations: SQL models with complex metric logic, automated refreshes and AI-assisted dashboards that replaced spreadsheet-based reporting.</p>
-              <ul class="case__outcomes">
-                <li>Designed SQL scripts to build tables and complex metric calculations, including <span class="hl">cumulative metrics via array functions</span>.</li>
-                <li>Automated data refresh workflows on <span class="hl">week-on-week snapshotted</span> data.</li>
-                <li>Delivered interactive dashboards on proprietary platforms, comparable to BigQuery and Looker, for <span class="hl">real-time KPI tracking</span> and strategic decisions.</li>
-                <li>Integrated an <span class="hl">AI chatbot</span> into the dashboard, so people can ask questions about the data and the dashboard itself in plain language.</li>
-                <li>Added <span class="hl">AI chart insights</span>: wrote a reusable prompt template that works across multiple charts and explains what each one shows.</li>
-              </ul>
-              <ul class="tags" aria-label="Skills used">
-                <li>SQL</li><li>Array functions</li><li>Data modeling</li><li>Dashboards</li><li>Generative AI</li><li>Prompt engineering</li>
-              </ul>
-              <span class="case__cta" aria-hidden="true">Explore the visual case study <span class="ms">arrow_forward</span></span>
-            </div>
-            <figure class="case__flow">
-              <ol class="flow" aria-label="Data flow">
-                <li class="flow__node flow__node--source" style="--i: 0"><span class="flow__stage">source</span><span class="flow__label">Data center operations data</span></li>
-                <li class="flow__node flow__node--transform" style="--i: 1"><span class="flow__stage">transform</span><span class="flow__label">SQL models, cumulative metrics, weekly snapshots</span></li>
-                <li class="flow__node flow__node--serve" style="--i: 2"><span class="flow__stage">serve</span><span class="flow__label">Interactive KPI dashboards</span></li>
-                <li class="flow__node flow__node--ai" style="--i: 3"><span class="flow__stage">ai layer</span><span class="flow__label">AI chatbot + AI chart insights</span></li>
-              </ol>
-              <figcaption>How the data flows</figcaption>
-            </figure>
-          </article>
-
-          <!-- Case 02 -->
-          <article class="case reveal" aria-labelledby="case-2-title">
-            <span class="case__index" aria-hidden="true">02</span>
-            <div class="case__text">
-              <p class="case__client">Global heavy-equipment manufacturer</p>
-              <h3 class="case__title" id="case-2-title" style="view-transition-name: case-title-2"><a class="case__link" href="projects/enterprise-analytics-qa.html">Enterprise Analytics: Functional &amp; QA</a></h3>
-              <p class="case__role">Role · Functional &amp; QA consultant</p>
-              <p class="case__summary">Testing analyst and functional contributor for enterprise logistics, inventory and manufacturing analytics, covering UI, ETL, data quality and transformation validation.</p>
-              <ul class="case__outcomes">
-                <li>Identified and resolved defects across <span class="hl">15 analytics screens</span> with developers and business stakeholders, getting releases ready.</li>
-                <li>Automated SQL and Python data-quality checks to validate integrity across <span class="hl">Snowflake, Oracle DB and flat files</span> landing in SQL Server.</li>
-                <li>Reviewed KPI logic and metric formulas, suggesting design and calculation changes that improved accuracy and usability.</li>
-                <li>Created and ran test plans and scripts in Azure DevOps covering KPIs, date filters, tooltips and more.</li>
-              </ul>
-              <ul class="tags" aria-label="Skills used">
-                <li>SQL</li><li>Python</li><li>Snowflake</li><li>Oracle DB</li><li>SQL Server</li><li>Azure DevOps</li>
-              </ul>
-              <span class="case__cta" aria-hidden="true">Explore the visual case study <span class="ms">arrow_forward</span></span>
-            </div>
-            <figure class="case__flow">
-              <ol class="flow" aria-label="Data flow">
-                <li class="flow__node flow__node--source" style="--i: 0"><span class="flow__stage">source</span><span class="flow__label">Snowflake · Oracle DB · flat files</span></li>
-                <li class="flow__node flow__node--store" style="--i: 1"><span class="flow__stage">store</span><span class="flow__label">SQL Server</span></li>
-                <li class="flow__node flow__node--transform" style="--i: 2"><span class="flow__stage">validate</span><span class="flow__label">Automated SQL + Python quality checks</span></li>
-                <li class="flow__node flow__node--serve" style="--i: 3"><span class="flow__stage">serve</span><span class="flow__label">15 analytics screens, release-ready</span></li>
-              </ol>
-              <figcaption>How the data flows</figcaption>
-            </figure>
-          </article>
-
-          <!-- Case 03 -->
-          <article class="case reveal" aria-labelledby="case-3-title">
-            <span class="case__index" aria-hidden="true">03</span>
-            <div class="case__text">
-              <p class="case__client">Fortune Global 100 PC &amp; printing company</p>
-              <h3 class="case__title" id="case-3-title" style="view-transition-name: case-title-3"><a class="case__link" href="projects/data-integration-migration.html">Enterprise Data Integration &amp; Migration</a></h3>
-              <p class="case__role">Role · Data engineer</p>
-              <p class="case__summary">SQL and Python ETL that unified 5+ sources for enterprise analytics, then made it 70% faster and moved 100M+ records to PostgreSQL without losing a single one.</p>
-              <ul class="case__outcomes">
-                <li>Cut ETL runtime by <span class="hl">70% (8.5 h → 2 h)</span> through indexing, partitioning and query tuning.</li>
-                <li>Led the migration of <span class="hl">100M+ records</span> from SQL Server to PostgreSQL with 100% data integrity.</li>
-                <li>Built Python (pandas, NumPy, requests) and SQL workflows integrating Adobe Analytics, Google Analytics, Baidu Analytics, PostgreSQL, SQL Server and Excel.</li>
-                <li>Reshaped Power BI datasets for Tableau with pivot and unpivot transformations.</li>
-              </ul>
-              <ul class="tags" aria-label="Skills used">
-                <li>Python</li><li>pandas</li><li>SQL</li><li>PostgreSQL</li><li>SQL Server</li><li>Power BI</li><li>Tableau</li>
-              </ul>
-              <span class="case__cta" aria-hidden="true">Explore the visual case study <span class="ms">arrow_forward</span></span>
-            </div>
-            <figure class="case__flow">
-              <ol class="flow" aria-label="Data flow">
-                <li class="flow__node flow__node--source" style="--i: 0"><span class="flow__stage">source</span><span class="flow__label">Adobe, Google &amp; Baidu Analytics, PostgreSQL, SQL Server, Excel</span></li>
-                <li class="flow__node flow__node--transform" style="--i: 1"><span class="flow__stage">transform</span><span class="flow__label">Python + SQL ETL workflows</span></li>
-                <li class="flow__node flow__node--store" style="--i: 2"><span class="flow__stage">store</span><span class="flow__label">PostgreSQL · 100M+ rows migrated</span></li>
-                <li class="flow__node flow__node--serve" style="--i: 3"><span class="flow__stage">serve</span><span class="flow__label">Power BI &amp; Tableau</span></li>
-              </ol>
-              <figcaption>How the data flows</figcaption>
-            </figure>
-          </article>
-        </div>
-
-        <p class="projects__more reveal">Side projects and experiments live on <a href="https://github.com/elanalina" target="_blank" rel="noopener">GitHub <span class="ms" aria-hidden="true">arrow_outward</span></a></p>
-      </div>
-    </section>
-
-    <!-- ============================== Contact ============================== -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="container">
-        <div class="contact__card reveal">
-          <p class="eyebrow"><span>04</span>Contact</p>
-          <h2 class="contact__title" id="contact-title">Got a dataset that needs some love? <em>Let's talk.</em></h2>
-          <p class="contact__text">I'm always happy to talk data engineering, analytics or a gnarly data problem. Email is the quickest way to reach me.</p>
+        <div class="contact__card">
+          <h2 class="section-title" id="contact-title">Get in <em>touch</em></h2>
+          <p class="contact__text">Have a question about my work or a role in mind? Email me.</p>
           <div class="contact__email">
             <a class="contact__address" href="mailto:elanalinae@gmail.com">elanalinae@gmail.com</a>
             <button class="copy-btn" type="button" data-copy-email>
@@ -470,10 +381,9 @@
             </button>
           </div>
           <ul class="contact__links">
-            <li><a href="Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Resume (PDF) <span class="ms" aria-hidden="true">description</span></a></li>
+            <li><a href="Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) <span class="ms" aria-hidden="true">description</span></a></li>
             <li><a href="https://www.linkedin.com/in/ela-naliina-lakshmi/" target="_blank" rel="noopener">LinkedIn <span class="ms" aria-hidden="true">arrow_outward</span></a></li>
             <li><a href="https://github.com/elanalina" target="_blank" rel="noopener">GitHub <span class="ms" aria-hidden="true">arrow_outward</span></a></li>
-            <li><a href="mailto:elanalinae@gmail.com">Email <span class="ms" aria-hidden="true">mail</span></a></li>
           </ul>
         </div>
       </div>
@@ -484,17 +394,17 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© <span id="year">2026</span> Elanaliina Elanchezhiyan</p>
-      <p class="footer-note">Plain HTML, CSS &amp; JavaScript. No frameworks, no trackers.<span class="footer-kbd"> Press <kbd>/</kbd> to explore.</span></p>
+      <p class="footer-kbd">Press <kbd>/</kbd> to search</p>
       <a class="to-top" href="#top">Back to top ↑</a>
     </div>
   </footer>
 
   <!-- Command palette -->
-  <dialog class="palette" id="palette" aria-label="Command palette">
+  <dialog class="palette" id="palette" aria-label="Search the portfolio">
     <div class="palette__search">
       <span class="ms" aria-hidden="true">search</span>
       <input id="palette-input" type="text" placeholder="Jump to a section, copy my email, switch theme…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-label="Search commands">
-      <kbd>esc</kbd>
+      <button class="palette__close" type="button" aria-label="Close search"><span class="ms" aria-hidden="true">close</span></button>
     </div>
     <ul class="palette__list" id="palette-list" role="listbox" aria-label="Commands"></ul>
     <p class="palette__foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></p>

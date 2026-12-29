@@ -7,7 +7,8 @@ Plain HTML, CSS and vanilla JavaScript: no build step, no frameworks, no tracker
 
 ## Highlights
 
-- **Query my résumé:** the hero has a working, read-only SQL console
+- **Data in bloom:** the frontispiece can be replotted as a halftone sampled from the illustration. Dot area corresponds to ink density.
+- **Query my résumé:** the SQL Lab has a working, read-only SQL console
   (`assets/js/sql.js`), with `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`,
   `COUNT(*)` and psql-style `\dt`, `\d <table>` and `\x`.
 - **Visual case studies:** every project opens a page with an animated
@@ -21,7 +22,7 @@ Plain HTML, CSS and vanilla JavaScript: no build step, no frameworks, no tracker
 ```
 index.html            page content (all sections)
 projects/*.html       visual case-study pages, one per project
-Elanaliina_Elanchezhiyan_Resume.pdf  100% ATS-compatible single-page résumé PDF
+Elanaliina_Elanchezhiyan_Resume.pdf  single-page résumé PDF
 404.html              custom "relation does not exist" page
 assets/css/styles.css design tokens (colors, type, spacing) + styles
 assets/js/data.js     tables behind the SQL console (edit these!)
@@ -29,7 +30,9 @@ assets/js/sql.js      tiny read-only SQL engine
 assets/js/main.js     theme, nav, reveals, console UI, command palette
 assets/css/case.css   case-study page components (pipelines, sliders, charts)
 assets/js/case.js     case-study interactions (slider, chat demo, template cycler)
-assets/img/           portrait, favicon, social preview image
+assets/js/bloom.js    print-to-dot plot interaction
+assets/fonts/         self-hosted typefaces and licenses
+assets/img/           illustrations, portrait, favicon, social preview image
 ```
 
 ## Editing
@@ -40,7 +43,7 @@ assets/img/           portrait, favicon, social preview image
 
 ## Run locally
 
-Open `index.html` directly in a browser, or serve the folder:
+Serve the folder so the browser can sample pixels from the same origin for the dot plot:
 
 ```sh
 python3 -m http.server 8000

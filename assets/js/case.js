@@ -129,9 +129,9 @@
     }
     function start() {
       if (reduce || timer || userPicked) return;
-      timer = setInterval(function () { select((idx + 1) % minis.length, true); }, 3200);
+      timer = setTimeout(function () { select((idx + 1) % minis.length, true); }, 3200);
     }
-    function stop() { clearInterval(timer); timer = null; }
+    function stop() { clearTimeout(timer); timer = null; }
 
     minis.forEach(function (m, k) {
       m.addEventListener('click', function () { userPicked = true; stop(); select(k, true); });
@@ -168,6 +168,9 @@
     var demo = null;
     var demoIndex = 0;
     var userHovered = false;
+    var picked = null;
+    var buttons = $$('td[data-k] button', box);
+    var status = $('[data-mapping]');
 
     function link(k, on) {
       cells.forEach(function (c) { if (c.getAttribute('data-k') === k) c.classList.toggle('is-linked', on); });
@@ -175,9 +178,28 @@
     function clear() { cells.forEach(function (c) { c.classList.remove('is-linked'); }); }
     function stopDemo() { clearInterval(demo); demo = null; clear(); }
 
+    function highlight(key) {
+      userHovered = true;
+      stopDemo();
+      if (key) link(key, true);
+    }
     cells.forEach(function (c) {
-      c.addEventListener('mouseenter', function () { userHovered = true; stopDemo(); link(c.getAttribute('data-k'), true); });
-      c.addEventListener('mouseleave', function () { link(c.getAttribute('data-k'), false); });
+      c.addEventListener('mouseenter', function () { highlight(c.dataset.k); });
+      c.addEventListener('mouseleave', function () { highlight(picked); });
+    });
+    buttons.forEach(function (button) {
+      var key = button.closest('td').dataset.k;
+      button.addEventListener('focus', function () { highlight(key); });
+      button.addEventListener('blur', function () { highlight(picked); });
+      button.addEventListener('click', function () {
+        picked = picked === key ? null : key;
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.closest('td').dataset.k === picked)); });
+        highlight(picked);
+        if (status) {
+          var row = cells.filter(function (cell) { return cell.dataset.k === picked && !cell.querySelector('button'); });
+          status.textContent = picked ? 'Matching row: ' + row.map(function (cell) { return cell.textContent; }).join(' · ') : 'Sample data.';
+        }
+      });
     });
 
     // On screens without hover, play a short walkthrough of the mapping.
@@ -186,6 +208,7 @@
         if (demo || userHovered) return;
         demo = setInterval(function () {
           clear();
+          if (demoIndex === 3) { stopDemo(); return; }
           link(keys[demoIndex % keys.length], true);
           demoIndex++;
         }, 1300);

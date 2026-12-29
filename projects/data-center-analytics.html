@@ -8,42 +8,41 @@
   <meta name="author" content="Elanaliina Elanchezhiyan">
   <link rel="canonical" href="https://elanalina.github.io/projects/data-center-analytics.html">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F7F0E6">
+  <meta name="theme-color" content="#FFF1F4">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Elanaliina Elanchezhiyan">
   <meta property="og:url" content="https://elanalina.github.io/projects/data-center-analytics.html">
   <meta property="og:title" content="Global Data Center Supply Chain Analytics · Case study">
   <meta property="og:description" content="How I turned spreadsheet reporting into live, AI-assisted dashboards: SQL models, weekly snapshots, an AI chatbot and AI chart insights from one reusable prompt template.">
-  <meta property="og:image" content="https://elanalina.github.io/assets/img/og-image.jpg">
+  <meta property="og:image" content="https://elanalina.github.io/assets/img/og-image.jpg?v=blush1">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://elanalina.github.io/assets/img/og-image.jpg">
+  <meta name="twitter:image" content="https://elanalina.github.io/assets/img/og-image.jpg?v=blush1">
 
-  <link rel="icon" href="../assets/img/favicon-48.png" type="image/png" sizes="48x48">
-  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="icon" href="../assets/img/favicon-48.png?v=blush1" type="image/png" sizes="48x48">
+  <link rel="icon" href="../assets/img/favicon.svg?v=blush1" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=blush1">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,0..100,0..1;1,9..144,300..800,0..100,0..1&amp;family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,300..500,0..1,0&amp;icon_names=api,arrow_back,arrow_downward,arrow_forward,arrow_outward,bar_chart,bolt,bug_report,chat_bubble,check,checklist,close,content_copy,dark_mode,dashboard,data_object,database,description,donut_large,event_repeat,fact_check,filter_alt,functions,inventory_2,keyboard_return,light_mode,lock,mail,menu,merge,monitoring,pivot_table_chart,query_stats,rule,schema,search,send,show_chart,smart_toy,speed,storage,swap_horiz,sync_alt,table_chart,task_alt,timer,touch_app,trending_down,tune,verified,verified_user,view_quilt,wand_stars&amp;display=block">
-  <link rel="stylesheet" href="../assets/css/styles.css">
-  <link rel="stylesheet" href="../assets/css/case.css">
+  <link rel="preload" href="../assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/instrumentsans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=blush1">
+  <link rel="stylesheet" href="../assets/css/case.css?v=blush1">
 
   <script>
     (function () {
       var root = document.documentElement, theme;
       try { theme = new URLSearchParams(location.search).get('theme') || localStorage.getItem('theme'); } catch (e) {}
       if (theme !== 'dark' && theme !== 'light') {
-        theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        theme = 'light';
       }
       root.setAttribute('data-theme', theme);
       root.classList.add('js');
     })();
   </script>
-  <script src="../assets/js/main.js" defer></script>
-  <script src="../assets/js/case.js" defer></script>
+  <script src="../assets/js/main.js?v=blush1" defer></script>
+  <script src="../assets/js/case.js?v=blush1" defer></script>
 </head>
 <body data-root="../">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -52,27 +51,27 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="../index.html" aria-label="Elanaliina Elanchezhiyan, home">
-        <span class="brand__mark" aria-hidden="true">e</span>
-        <span class="brand__name" aria-hidden="true">elanaliina<span class="brand__dot">.</span></span>
+        <span>Elanaliina</span>
+        <svg viewBox="0 0 160 18" aria-hidden="true"><path d="M7 15 Q62 2 151 5 C159 6 129 7 111 10" fill="none" stroke="currentColor" stroke-linecap="round"/></svg>
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul>
-          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#projects" class="is-active" aria-current="location">Projects</a></li>
+          <li><a href="../index.html#about">About me</a></li>
           <li><a href="../index.html#experience">Experience</a></li>
-          <li><a href="../index.html#projects" class="is-active" aria-current="page">Projects</a></li>
+          <li><a href="../index.html#lab">SQL Lab</a></li>
           <li><a href="../index.html#contact">Contact</a></li>
-          <li><a href="../Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
         </ul>
       </nav>
       <div class="header-actions">
-        <button class="kbd-btn" id="palette-open" type="button" aria-label="Open command palette" aria-haspopup="dialog">
+        <button class="icon-btn" id="palette-open" type="button" aria-label="Search the portfolio" title="Search (Ctrl or ⌘ + K)" aria-haspopup="dialog">
           <span class="ms" aria-hidden="true">search</span>
-          <kbd class="kbd-hint">⌘K</kbd>
         </button>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">
           <span class="ms theme-icon theme-icon--dark" aria-hidden="true">dark_mode</span>
           <span class="ms theme-icon theme-icon--light" aria-hidden="true">light_mode</span>
         </button>
+        <a class="header-resume" href="../Elanaliina_Elanchezhiyan_Resume.pdf" target="_blank" rel="noopener">Résumé <span class="ms" aria-hidden="true">arrow_outward</span></a>
         <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
           <span class="ms" aria-hidden="true">menu</span>
         </button>
@@ -82,13 +81,17 @@
 
   <main id="main">
     <section class="cs-hero" aria-labelledby="cs-title">
-      <div class="hero__glow" aria-hidden="true"></div>
       <div class="container">
         <a class="cs-back" href="../index.html#projects"><span class="ms" aria-hidden="true">arrow_back</span>All projects</a>
-        <p class="case__client reveal">Case study 01 · MAANG technology company</p>
-        <h1 class="cs-title reveal" id="cs-title" style="view-transition-name: case-title-1">Global Data Center Supply Chain Analytics</h1>
-        <p class="cs-tagline reveal">From spreadsheet reports to live, AI-assisted dashboards for global data center operations.</p>
-        <ul class="cs-meta reveal"><li><b>Role ·</b> Analytics consultant</li><li><b>Focus ·</b> SQL modeling · Dashboards · Generative AI</li></ul>
+        <div class="cs-intro">
+          <div>
+            <p class="case__client">Case study 01 · Technology client</p>
+            <h1 class="cs-title" id="cs-title" style="view-transition-name: case-title-1">Global Data Center <em>Supply Chain Analytics</em></h1>
+            <p class="cs-tagline">I replaced spreadsheet reports with interactive dashboards for global data center operations.</p>
+            <ul class="cs-meta"><li><b>Role ·</b> Analytics consultant</li><li><b>Focus ·</b> SQL modeling · Dashboards · Generative AI</li></ul>
+          </div>
+          <img class="engraving cs-art" src="../assets/img/data-center.webp" width="960" height="640" alt="" style="view-transition-name: plate-1">
+        </div>
         <ul class="glance" aria-label="At a glance">
           <li class="glance__tile reveal">
             <span class="ico stage--marigold" aria-hidden="true"><span class="ms">event_repeat</span></span>
@@ -204,7 +207,7 @@
       <div class="container">
         <header class="cs-head">
           <p class="eyebrow reveal"><span>03</span>Conversational analytics</p>
-          <h2 class="reveal">Ask the dashboard <em>anything</em></h2>
+          <h2 class="reveal">Ask the dashboard <em>a question</em></h2>
           <p class="reveal">I integrated an AI chatbot into the dashboard, so people can ask questions about the data, or about the dashboard itself, in plain language.</p>
         </header>
         <div class="cs-split">
@@ -232,7 +235,7 @@
       <div class="container">
         <header class="cs-head">
           <p class="eyebrow reveal"><span>04</span>AI chart insights</p>
-          <h2 class="reveal">One prompt template, <em>every chart</em></h2>
+          <h2 class="reveal">One prompt template, <em>many charts</em></h2>
           <p class="reveal">Instead of writing a prompt for each chart, I wrote one reusable template. Each chart fills in its own details, and the model returns a short insight about what that chart shows.</p>
         </header>
         <div class="tpl reveal" data-template>
@@ -331,11 +334,11 @@
     </div>
   </footer>
 
-  <dialog class="palette" id="palette" aria-label="Command palette">
+  <dialog class="palette" id="palette" aria-label="Search the portfolio">
     <div class="palette__search">
       <span class="ms" aria-hidden="true">search</span>
       <input id="palette-input" type="text" placeholder="Jump to a section, open a project, switch theme…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-label="Search commands">
-      <kbd>esc</kbd>
+      <button class="palette__close" type="button" aria-label="Close search"><span class="ms" aria-hidden="true">close</span></button>
     </div>
     <ul class="palette__list" id="palette-list" role="listbox" aria-label="Commands"></ul>
     <p class="palette__foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></p>
