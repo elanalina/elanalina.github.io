@@ -33,10 +33,15 @@ window.RESUME_DB = {
   },
 
   skills: {
-    description: 'Tools and techniques',
+    description: 'Tools I use (≈ closest public equivalent)',
     columns: ['category', 'skill'],
     rows: [
+      ['Current client', '≈ BigQuery'],
+      ['Current client', '≈ Looker'],
+      ['Current client', '≈ Cloud Composer'],
+      ['Current client', '≈ Git'],
       ['Languages', 'SQL'],
+      ['Languages', 'GoogleSQL'],
       ['Languages', 'Python'],
       ['Python', 'pandas'],
       ['Python', 'NumPy'],
